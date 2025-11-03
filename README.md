@@ -17,3 +17,4 @@ UniSat Wallet - the first open-source browser extension wallet for Ordinals on b
 ## Special Thanks
 
 Thanks to the MetaMask team for their contributions to the browser extension wallet community, UniSat Wallet relies heavily on their contributions.
+"### Note from contributor\nImproved documentation for new contributors." 
